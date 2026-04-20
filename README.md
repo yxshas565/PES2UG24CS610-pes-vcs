@@ -2,7 +2,7 @@
 
 ## Submission Note
 
-- SRN: `PES2UG24CS580`
+- SRN: `PES2UG24CS610`
 - Report: `report.pdf` at repository root
 - Commit history: minimum 5 commits completed for each implementation phase
 
